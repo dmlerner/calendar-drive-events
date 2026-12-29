@@ -1,0 +1,8 @@
+[Unit]
+Description=Calendar Drive Events: sync traffic-aware drive events to Google Calendar
+
+[Service]
+Type=oneshot
+Nice=10
+WorkingDirectory=%h/gdrive/life/personal/calendar-drive-events
+ExecStart=%h/gdrive/life/personal/calendar-drive-events/venv/bin/python -m drive_events --apply
